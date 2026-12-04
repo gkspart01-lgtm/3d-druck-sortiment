@@ -1,0 +1,4 @@
+images/_uebersicht.png
+models/stl/*.stl
+__pycache__/
+*.pyc
