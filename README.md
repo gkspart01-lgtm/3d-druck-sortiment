@@ -1,8 +1,8 @@
 # 3D-Druckservice: Sortiment, Preise, Rechtslage
 
 Planungsgrundlage für einen 3D-Druckservice als Kleingewerbe in Deutschland:
-**22 Produktideen** mit Preisband, Aufwand, Rechtsstatus und Quellmodell,
-dazu Preiskalkulation und eine Recht-Checkliste mit Gesetzesquellen.
+**24 Hauptprodukte + 6 Grenzfälle** mit Preisband, Aufwand, Rechtsstatus und
+Quellmodell, dazu Preiskalkulation und eine Recht-Checkliste mit Gesetzesquellen.
 
 Stand: **04.12.2026** · Alle Preise in EUR, Verkauf an Endkunden in DE.
 
@@ -12,11 +12,11 @@ Stand: **04.12.2026** · Alle Preise in EUR, Verkauf an Endkunden in DE.
 
 | Datei | Inhalt |
 |---|---|
-| [`PRODUKTE.md`](PRODUKTE.md) | 30 Ideen: 22 Hauptprodukte + Grenzfälle + „was nicht läuft", je mit Bild, Preis, Aufwand, Rechtsstatus, Quellmodell |
+| [`PRODUKTE.md`](PRODUKTE.md) | 30 Ideen: 24 Hauptprodukte + 6 Grenzfälle + „was nicht läuft", je mit Bild, Preis, Aufwand, Rechtsstatus, Quellmodell |
 | [`docs/recht-checkliste.md`](docs/recht-checkliste.md) | To-do-Liste vor dem ersten Verkauf: Gewerbe, GPSR, Spielzeug, Lizenzen, LUCID, Produkthaftung |
 | [`docs/preise-und-kalkulation.md`](docs/preise-und-kalkulation.md) | Preisformel, Beispielrechnung, Faustregeln, was die Marge killt |
 | [`docs/quellen.md`](docs/quellen.md) | Alle Links, getrennt in Gesetze/Behörden, Marktbeobachtung, Fremdmodelle |
-| [`models/`](models/) | Python-Skripte, die 22 druckbare Beispielmodelle erzeugen (CadQuery) |
+| [`models/`](models/) | Python-Skripte + fertige STLs von 22 druckbaren Beispielmodellen (CadQuery / CC0) |
 | [`images/`](images/) | Renderings aller Modelle (eigene Bilder, keine fremden Produktfotos) |
 
 ## Die drei wichtigsten Aussagen

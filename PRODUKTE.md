@@ -1,4 +1,7 @@
-# Produkt-Sortiment: 22 Ideen für einen 3D-Druckservice
+# Produkt-Sortiment: 30 Ideen für einen 3D-Druckservice
+
+**24 Hauptprodukte** (Abschnitte 1–24) + **6 Grenzfälle** (25–30, nur mit Prüfung
+oder besser gar nicht).
 
 Stand: 04.12.2026. Preise sind **Straßenpreise für Endkunden in Deutschland**
 (kein Netto-Einkaufspreis). Die Preisbänder stammen aus einer Stichprobe der
