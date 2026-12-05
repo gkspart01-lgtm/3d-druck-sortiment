@@ -97,3 +97,15 @@ CC BY-NC / ND = **Verkauf nicht erlaubt**. Printables-Standardlizenz = **nicht k
 - Fidget: https://www.thingiverse.com/thing:4906027 (CC BY 4.0)
 - Tabletop: https://www.thingiverse.com/thing:5579061 (CC BY-NC 4.0 — Verkauf verboten)
 - Flexi: https://www.thingiverse.com/thing:6515841 (CC BY-NC-ND — Verkauf verboten) · kommerzielle Lizenz: https://www.cinderwing3d.com/
+
+## Figuren & fremde Comics
+
+| Thema | Quelle |
+|---|---|
+| xkcd-Lizenz (CC BY-NC 2.5, „not to sell") | https://xkcd.com/license.html |
+| CC BY-NC 2.5 im Klartext | https://creativecommons.org/licenses/by-nc/2.5/ |
+| Urheberrecht Zeichnungen (§ 2 UrhG) | https://www.gesetze-im-internet.de/urhg/__2.html |
+| Werktitelschutz (§ 5 MarkenG) | https://www.gesetze-im-internet.de/markeng/__5.html |
+| Schöpfungshöhe bei Zeichnungen | https://titelschutz-magazin.de/titelschutz/artikel/101-schoepfungshoehe-bei-zeichnungen.html |
+| xkcd-Figuren als 3D-Modelle (Lizenz dort prüfen) | https://www.thingiverse.com/thing:1172630 · https://www.thingiverse.com/thing:4576507 · https://www.printables.com/model/104546-the-what-if-we-tried-more-power-guy-from-xkcd |
+| Kommerzielle Lizenzen für Figuren-Designer (Beispiel) | https://www.cinderwing3d.com/ |

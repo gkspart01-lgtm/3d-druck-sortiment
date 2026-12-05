@@ -362,6 +362,77 @@ def teelicht_stern(d=74.0, h=52.0, wand=2.6, sterne=8):
     return form
 
 
+
+def _stab(p1, p2, r):
+    """Zylinder zwischen zwei Punkten (Glied einer Strichfigur)."""
+    a = cq.Vector(*p1)
+    b = cq.Vector(*p2)
+    d = b - a
+    laenge = d.Length
+    return cq.Solid.makeCylinder(r, laenge, a, d.normalized())
+
+
+def _kugel(p, r):
+    return cq.Solid.makeSphere(r, cq.Vector(*p))
+
+
+def strichmaennchen(hoehe=70.0, strich=2.2, kopf_r=7.0, basis_d=44.0,
+                    magnet_d=10.4, magnet_t=5.0):
+    """Eigenes Strichmaennchen als Schreibtisch-/Whiteboard-Figur.
+
+    Bewusst generisch: KEINE xkcd-Figuren und keine Comic-Merkmale (Zylinderhut,
+    Beret o. Ae.), damit keine fremden Urheber-/Markenrechte beruehrt werden.
+    Basis mit Tasche fuer einen 10x5-mm-Neodym-Magneten.
+    """
+    basis_h = 5.0
+    fuss_z = basis_h
+    huefte_z = basis_h + 0.40 * (hoehe - basis_h)
+    schulter_z = basis_h + 0.70 * (hoehe - basis_h)
+    hals_z = schulter_z + 1.6
+    kopf_z = hals_z + kopf_r
+
+    teile = []
+    basis = cq.Solid.makeCylinder(basis_d / 2.0, basis_h, cq.Vector(0, 0, 0),
+                                  cq.Vector(0, 0, 1))
+    basis = basis.cut(cq.Solid.makeCylinder(magnet_d / 2.0, magnet_t + 1.0,
+                                           cq.Vector(0, 0, basis_h - magnet_t),
+                                           cq.Vector(0, 0, 1)))
+    basis = cq.Workplane(obj=basis).edges(">Z").fillet(1.5).val()
+    teile.append(basis)
+
+    huefte = (0.0, 0.0, huefte_z)
+    schulter = (0.0, 0.0, schulter_z)
+
+    # Beine: leichte Schrittstellung
+    for sx, fy in ((-1, -4.0), (1, 5.0)):
+        fuss = (sx * 8.0, fy, fuss_z + 2.0)
+        teile.append(_stab(huefte, fuss, strich))
+        teile.append(_kugel(fuss, strich * 2.0))
+
+    # Koerper + Hals + Kopf
+    teile.append(_stab(huefte, schulter, strich * 1.15))
+    teile.append(_kugel(schulter, strich * 1.6))
+    teile.append(_kugel(huefte, strich * 1.6))
+    teile.append(_stab(schulter, (0, 0, hals_z), strich * 0.9))
+    teile.append(_kugel((0.0, -0.5, kopf_z), kopf_r))
+
+    # Arme mit Ellenbogen: links locker nach unten, rechts winkend
+    arme = (
+        ((-9.5, -2.5, huefte_z + 13.0), (-13.5, -3.5, huefte_z + 2.0)),   # haengend
+        ((9.0, -2.0, schulter_z + 8.0), (13.5, -2.5, schulter_z + 15.0)),  # winkend
+    )
+    for ellbogen, hand in arme:
+        teile.append(_stab(schulter, ellbogen, strich))
+        teile.append(_kugel(ellbogen, strich * 1.7))
+        teile.append(_stab(ellbogen, hand, strich))
+        teile.append(_kugel(hand, strich * 2.1))
+
+    fig = teile[0]
+    for t in teile[1:]:
+        fig = fig.fuse(t)
+    return fig
+
+
 MODELS = {
     "spiralvase": spirol_vase,
     "facettenvase": facetten_vase,
@@ -388,6 +459,7 @@ MODELS = {
     "tetris_magnete": tetris_magnete,
     "magnet_fotorahmen": magnet_fotorahmen,
     "teelicht_stern": teelicht_stern,
+    "strichmaennchen": strichmaennchen,
 }
 
 if __name__ == "__main__":
@@ -405,7 +477,7 @@ if __name__ == "__main__":
             bb = s.BoundingBox()
             stl_path = os.path.join(OUT_STL, name + ".stl")
             cq.exporters.export(cq.Workplane(obj=s), stl_path,
-                                tolerance=0.05, angularTolerance=0.3)
+                                tolerance=0.02, angularTolerance=0.12)
             fix_mesh(stl_path)
             m = fix_mesh(stl_path)
             print("%-20s ok  vol=%6.1f cm3  bbox=%5.0f x %5.0f x %5.0f  watertight=%s" % (

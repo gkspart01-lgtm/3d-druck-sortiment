@@ -33,7 +33,7 @@ MAP = {
     "stiftehalter": "buero", "handyhalter": "buero", "buchstuetze": "buero",
     "kopfhoererhaken": "buero", "wandhaken": "werkstatt",
     "tetris_magnete": "deko", "magnet_fotorahmen": "buero",
-    "teelicht_stern": "deko",
+    "teelicht_stern": "deko", "strichmaennchen": "buero",
 }
 
 

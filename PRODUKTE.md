@@ -1,7 +1,8 @@
 # Produkt-Sortiment: 30 Ideen für einen 3D-Druckservice
 
-**27 Hauptprodukte** (Abschnitte 1–27) + **6 Grenzfälle** (28–33, nur mit Prüfung
-oder besser gar nicht). Neu in 12/2026: Magnete & Licht (25–27).
+**28 Hauptprodukte** (Abschnitte 1–28) + **6 Grenzfälle** (29–34, nur mit Prüfung
+oder besser gar nicht). Neu in 12/2026: Magnete & Licht (25–27) und
+Strichmännchen (28). Am Ende: warum xkcd-Figuren nicht verkauft werden dürfen.
 
 Stand: 04.12.2026. Preise sind **Straßenpreise für Endkunden in Deutschland**
 (kein Netto-Einkaufspreis). Die Preisbänder stammen aus einer Stichprobe der
@@ -298,9 +299,40 @@ Modelle liegen als STL im Repo, Maße passen zu deinen vorhandenen 6×2-mm-Magne
 - **Recht:** GPSR, kein CE; keine fremden Fotos/Logos als Beispielbild verwenden.
 - **Modell:** eigenes Modell im Repo (CC0), Fenster 78 × 98 mm (Polaroid/9×9-Foto).
 
+## Figuren — eigener Entwurf statt fremder IP
+
+### 28. Strichmännchen-Figuren (eigener Entwurf)
+
+![Strichmännchen](images/strichmaennchen.png)
+
+- **Preis:** 8–16 € (einzeln), 3er-Set 22–30 € · **Aufwand:** klein — 1–1,5 h, ~10 g
+- **Warum es läuft:** Sofort lesbare Figur, funktioniert als Schreibtisch-Deko, Mitbringsel und Foto-Objekt; Personalisierung (Name, Team-Farbe, Magnetfuß) ist leicht möglich. Mit der **10×5-mm-Magnet-Tasche** in der Basis hält sie auf Whiteboards und Metallflächen — dein Magnetbestand passt.
+- **Bauart:** 70 mm hoch, 44 mm Basis, Strichstärke 4,4 mm (druckbar ohne Stützen, steht stabil). Beine in Schrittstellung, ein Arm winkt.
+- **Recht:** eigener Entwurf = deine Rechte, kein fremder IP-Anteil. **Keine xkcd-Merkmale** (kein Zylinderhut, kein Beret, keine Comic-Namen) — sonst kippt die Sache (siehe unten). Als Deko für Erwachsene anbieten, nicht als Kinderspielzeug (GPSR-Warnhinweis, verschluckbare Kleinteile).
+- **Modell:** eigenes Modell im Repo (`models/stl/strichmaennchen.stl`, CC0).
+
+**Varianten, die sich gut verkaufen lassen:** gleiche Figur mit anderer Pose (sitzend, mit Kaffeetasse), als „Team-Maskottchen" in Firmenfarben, mit Kundenlogo auf der Basis (Personalisierung = höherer Preis, kein Preisvergleich).
+
+## Warum xkcd-Figuren nicht verkauft werden dürfen
+
+Kurzfassung: **geht nicht kommerziell.** Die Comics stehen unter
+**CC BY-NC 2.5 — „free to copy and share these comics (but not to sell them)"**
+(Randall Munroe, https://xkcd.com/license.html). Der Verkauf gedruckter Figuren
+ist eine kommerzielle Nutzung *und* eine Nachbildung geschützter Zeichnungen.
+
+- **Lizenz:** NC = non-commercial. Verkauf, auch einzelne Stücke über Kleinanzeigen, fällt darunter. Namensnennung allein macht es nicht erlaubt.
+- **Urheberrecht:** Die Figuren/Charaktere sind zeichnerische Werke (§ 2 UrhG); eine 3D-Figur ist eine Vervielfältigung/Bearbeitung, dafür braucht es eine Erlaubnis, die die NC-Lizenz gerade nicht gibt.
+- **Marke/Titel:** „xkcd" ist als Werktitel geschützt (§ 5 MarkenG) — schon die Namensnennung im Listing ist riskant.
+- **Fremde Modelle helfen nicht:** Modelle auf Thingiverse/Printables sind häufig selbst NC lizenziert (z. B. Thing 1172630, Thing 4576507) und dürfen die Rechte von Munroe ohnehin nicht erweitern.
+- **Ausnahmen gibt es nur mit Erlaubnis:** Munroe lädt ausdrücklich ein, bei Unsicherheit zu fragen (licensing@xkcd.com). Wer wirklich xkcd-Figuren verkaufen will, braucht eine schriftliche kommerzielle Lizenz — alles andere ist ein Abmahnfall.
+
+**Was stattdessen geht:** generische Strichmännchen (eigener Entwurf, siehe Nr. 28),
+eigene Maskottchen, oder Figuren aus Modellen mit **kommerzieller** Lizenz
+(Patreon-Tier der Designer, z. B. Cinderwing3D).
+
 ## Grenzfälle: nur mit Vorsicht oder gar nicht
 
-### 28. Steckspiel / Stapelturm (Deko-Spielzeug)
+### 29. Steckspiel / Stapelturm (Deko-Spielzeug)
 
 ![Steckspiel](images/steckspiel.png)
 
@@ -309,14 +341,14 @@ Modelle liegen als STL im Repo, Maße passen zu deinen vorhandenen 6×2-mm-Magne
 - **Quellmodell:** eigenes Modell im Repo (`models/stl/steckspiel.stl`, CC0).
 - **Recht: ⚠️ Spielzeug.** Wenn Form und Gestaltung auf Kinder unter 14 zielen, gilt die Spielzeugrichtlinie 2009/48/EG: CE, EN 71-1/-2/-3, technische Unterlagen, Konformitätserklärung. „Nicht als Spielzeug deklariert" ändert daran nichts. Als **Erwachsenen-Deko („Schreibtisch-Objekt")** deklarieren, kindliche Optik vermeiden — und im Zweifel nicht verkaufen (siehe `docs/recht-checkliste.md`).
 
-### 29. Flexi-/Articulated-Figuren (Drache, Tiere)
+### 30. Flexi-/Articulated-Figuren (Drache, Tiere)
 
 - **Preis:** 12–35 € · **Aufwand:** mittel, 3–6 h, print-in-place
 - **Warum:** Sehr hohe Nachfrage (Sammelserien), aber: **klassisches Kinderspielzeug** → CE + EN 71-Prüfung. Zudem sind viele Modelle **CC BY-NC-ND** (Verkauf verboten) oder nur mit kommerzieller Lizenz (z. B. Cinderwing3D, ca. 10 $/Monat) nutzbar.
 - **Recht: ⚠️ nur mit Prüfung und Lizenz.** Für die meisten Kleingewerbe nicht wirtschaftlich.
 - **Quellmodell:** https://www.thingiverse.com/thing:6515841 (CC BY-NC-ND 4.0 — **Verkauf nicht erlaubt**, nur Referenz) / https://www.cinderwing3d.com/ (kommerzielle Lizenz)
 
-### 30. Wandhaken / Garderobenhaken
+### 31. Wandhaken / Garderobenhaken
 
 ![Wandhaken](images/wandhaken.png)
 
@@ -325,21 +357,21 @@ Modelle liegen als STL im Repo, Maße passen zu deinen vorhandenen 6×2-mm-Magne
 - **Recht:** **Produkthaftung** — Traglast testen und angeben (z. B. „getestet mit 5 kg"), Montageanleitung, geeignete Dübel. Kein CE.
 - **Quellmodell:** https://www.thingiverse.com/thing:7026219 (CC BY-SA 4.0)
 
-### 31. Tabletop-Miniaturen / Gelände
+### 32. Tabletop-Miniaturen / Gelände
 
 - **Preis:** 5–15 € pro Figur, 25–60 € pro Set · **Aufwand:** klein (Resin), mittel (FDM-Gelände)
 - **Warum:** Belegtes Verkaufsvolumen (Etsy DE: einzelne Tabletop-Listings mit mehreren hundert Bewertungen).
 - **Recht:** **Keine fremde IP** (Warhammer, D&D-Charaktere, Filmfiguren). Nur eigene oder kommerziell lizenzierte Designs (z. B. Patreon-Lizenz der Designer).
 - **Quellmodell:** https://www.thingiverse.com/thing:5579061 (CC BY-NC 4.0 — **Verkauf nicht erlaubt**)
 
-### 32. Brettspiel-Inserts / Sortierboxen
+### 33. Brettspiel-Inserts / Sortierboxen
 
 - **Preis:** 25–70 € · **Aufwand:** groß, > 4 h, hoher Materialverbrauch
 - **Warum:** Klare Zahlungsbereitschaft bei Brettspiel-Fans, aber kleines Suchvolumen — eher Katalogergänzung als Hauptprodukt.
 - **Recht:** GPSR; Spielename nur beschreibend („passend für …"), keine Logos/Artwork des Verlags.
 - **Quellmodell:** https://www.thingiverse.com/thing:7084522 (CC BY-SA 4.0)
 
-### 33. Katzen-Futterball / Katzenspielzeug
+### 34. Katzen-Futterball / Katzenspielzeug
 
 - **Preis:** 6–18 € · **Aufwand:** klein, 1–2 h
 - **Warum:** Tierbedarf fällt **nicht** unter die Spielzeugrichtlinie → rechtlich deutlich einfacher als Kinderspielzeug. „Kein Kinderspielzeug" ist hier auch zutreffend.
@@ -358,6 +390,7 @@ Modelle liegen als STL im Repo, Maße passen zu deinen vorhandenen 6×2-mm-Magne
 | Küchenhelfer mit Lebensmittelkontakt | LFGB-Konformität + Migrationstests nötig | https://printtosell.de/3d-druck-lebensmittelecht |
 | Kinderspielzeug unter 3 / Kleinteile-Sets | CE, EN 71, Produkthaftung; neue Spielzeug-VO ab 08/2030 | https://eur-lex.europa.eu/eli/reg/2025/2509/oj |
 | Ersatzteile für Fremdgeräte | Patente, Designs, Marken; Haftung bei sicherheitsrelevanten Teilen | https://foundingfits.de/3d-druck-selbststaendig |
+| xkcd-Figuren | CC BY-NC 2.5 (not to sell), Werktitel xkcd geschützt | https://xkcd.com/license.html |
 | Fan-Art (Film/Game-Figuren, Logos) | Urheber-/Markenrecht, Abmahnrisiko — Lizenz des Designers hilft nicht | https://www.gesetze-im-internet.de/markeng/__14.html |
 | Kfz-Halterungen | Produkthaftung ohne Verschulden; „nur Deko" schützt nicht | https://www.gesetze-im-internet.de/prodhaftg/__1.html |
 | Große Möbel/Regalsysteme | Versandvolumen, Sperrgut-Retouren, Gebühren fressen die Marge | https://help.etsy.com/hc/de/articles/115014483627 |

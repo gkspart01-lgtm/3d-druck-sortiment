@@ -21,7 +21,7 @@ TITEL = {
     "schluesselanhaenger": "Schlüsselanhänger", "steckspiel": "Steckspiel",
     "eierhalter": "Eierhalter", "gewuerzregal": "Gewürzregal",
     "tetris_magnete": "Tetris-Magnete", "magnet_fotorahmen": "Magnet-Fotorahmen",
-    "teelicht_stern": "Teelicht-Stern",
+    "teelicht_stern": "Teelicht-Stern", "strichmaennchen": "Strichmännchen",
 }
 
 cols, tile, pad, cap = 7, 300, 14, 26
