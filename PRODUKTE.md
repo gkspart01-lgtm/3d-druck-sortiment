@@ -1,7 +1,7 @@
 # Produkt-Sortiment: 30 Ideen für einen 3D-Druckservice
 
-**24 Hauptprodukte** (Abschnitte 1–24) + **6 Grenzfälle** (25–30, nur mit Prüfung
-oder besser gar nicht).
+**27 Hauptprodukte** (Abschnitte 1–27) + **6 Grenzfälle** (28–33, nur mit Prüfung
+oder besser gar nicht). Neu in 12/2026: Magnete & Licht (25–27).
 
 Stand: 04.12.2026. Preise sind **Straßenpreise für Endkunden in Deutschland**
 (kein Netto-Einkaufspreis). Die Preisbänder stammen aus einer Stichprobe der
@@ -15,13 +15,14 @@ angegeben, vor dem Verkauf selbst prüfen und Screenshot der Modellseite ablegen
 
 ---
 
-## Top 5, wenn du klein anfangen willst
+## Top 6, wenn du klein anfangen willst
 
-1. **Untersetzer-Set** — 4er/6er-Set, Bruch unwahrscheinlich, Versand als Warensendung, kein Elektro-/Lebensmittelrecht.
-2. **Übertöpfe (rund + eckig)** — funktionales Problem (Wasserabzug), kaum lokale Konkurrenz, Bündelung mit Pflanzenstab.
-3. **Stiftehalter / Schreibtisch-Organizer** — kein Passformrisiko, Modul-Sets erhöhen den Warenkorb.
-4. **Lampenschirm ohne Elektrik** — höchste Preise im Sortiment, wenig deutsche Anbieter, aber Druckzeit > 5 h.
-5. **Seifenschale / Bad-Accessoire** — kleines Teil, klares Funktionsversprechen, geringe Retourenquote.
+1. **Tetris-Magnete** — sieht auf jedem Foto gut aus, 40 g Material, deine 6×2-Magnete passen, 14–24 € pro Set.
+2. **Untersetzer-Set** — 4er/6er-Set, Bruch unwahrscheinlich, Versand als Warensendung, kein Elektro-/Lebensmittelrecht.
+3. **Übertöpfe (rund + eckig)** — funktionales Problem (Wasserabzug), kaum lokale Konkurrenz, Bündelung mit Pflanzenstab.
+4. **Stiftehalter / Schreibtisch-Organizer** — kein Passformrisiko, Modul-Sets erhöhen den Warenkorb.
+5. **Lampenschirm ohne Elektrik** — höchste Preise im Sortiment, wenig deutsche Anbieter, aber Druckzeit > 5 h.
+6. **Seifenschale / Bad-Accessoire** — kleines Teil, klares Funktionsversprechen, geringe Retourenquote.
 
 **Finger weg (rechtlich):** Kinderspielzeug mit CE-Pflicht, Keksausstecher & alles
 mit Lebensmittelkontakt, Fan-Art (Pokémon/Disney/LEGO), Handyhüllen, Kfz-Teile.
@@ -262,9 +263,44 @@ mit Lebensmittelkontakt, Fan-Art (Pokémon/Disney/LEGO), Handyhüllen, Kfz-Teile
 
 ---
 
+## Magnete & Licht — was auf Fotos gut aussieht
+
+Genau die Ecke, in die deine zwei Beispiele zielen: kleine Objekte mit einem
+Trick (Magnet, Lichtschein), die auf einem Handyfoto sofort funktionieren.
+Modelle liegen als STL im Repo, Maße passen zu deinen vorhandenen 6×2-mm-Magneten.
+
+### 25. Tetris-Magnete (7 Teile)
+
+![Tetris-Magnete](images/tetris_magnete.png)
+
+- **Preis:** 14–24 € pro Set · **Aufwand:** klein — 45–60 min Druck (86 cm³, ~40 g), 10 min Magnete einkleben
+- **Warum es läuft:** Retro-/Gamer-Geschenk mit Sammel-Effekt; vergleichbare 7-teilige Sets liegen bei ~16 $ (≈ 15 €) und es gibt mehrere Anbieter, also echte Nachfrage. Klein, leicht, als Warensendung verschickbar, Materialkosten < 1 €.
+- **Deine Magnete:** 28 Taschen Ø 6,4 × 2,1 mm — passt für **6 × 2 mm N35** (600 Stück vorrätig). Für die 6×3-mm-Reste im Skript `magnet_t=3.2` setzen.
+- **Recht:** Als Kühlschrank-/Büro-Deko (14+) verkaufen, **nicht** als Kinderspielzeug. Warnhinweis ist Pflicht: „Enthält starke Magnete — bei Verschlucken lebensgefährlich, nicht für Kinder unter 14 Jahren." Kein CE als Deko, aber Risikoanalyse in den GPSR-Unterlagen.
+- **Modell:** eigenes Modell im Repo (`models/stl/tetris_magnete.stl`, CC0), 139 × 214 mm Platte — passt auf ein 220×220-Bett.
+
+### 26. Teelicht-Stern (Lichtschein)
+
+![Teelicht-Stern](images/teelicht_stern.png)
+
+- **Preis:** 12–22 € · **Aufwand:** klein — 1,5–2 h, ~35 g (in Vase-Mode noch weniger)
+- **Warum es läuft:** Licht-Deko verkauft sich über das Foto: dunkler Raum, warmes Licht durch die Sternöffnungen. Im Herbst/Winter der stärkste Impulskauf, funktioniert aber auch als Ganzjahres-Objekt.
+- **Bauart:** 8 Sternfenster, Wand 2,6 mm, Boden 5 mm — nur für **LED-Teelichter**. Echtes Wachs nicht empfehlen (Wärmestau, Brandrisiko).
+- **Recht:** GPSR, kein CE. Hinweis: „Nur mit LED-Teelicht betreiben, nicht unbeaufsichtigt."
+- **Modell:** eigenes Modell im Repo (CC0). Für die Weihnachtsvariante (Santa, wie in deinem Printables-Link) brauchst du die **kommerzielle Lizenz** des Designers (SabreDesign: Patreon) — oder eine eigene Silhouette bauen; Fremdmodell ohne Lizenz verkaufen ist der klassische Abmahnfall.
+
+### 27. Magnet-Fotorahmen (Polaroid)
+
+![Magnet-Fotorahmen](images/magnet_fotorahmen.png)
+
+- **Preis:** 9–18 € (einzeln), 3er-Set 24–30 € · **Aufwand:** klein — 1–1,5 h, ~20 g
+- **Warum es läuft:** Personalisierung ohne Aufwand (Foto einklemmen, fertig), Kühlschrank = tägliche Sichtbarkeit, passt als Mitbringsel. Zwei 6×2-mm-Magnete reichen.
+- **Recht:** GPSR, kein CE; keine fremden Fotos/Logos als Beispielbild verwenden.
+- **Modell:** eigenes Modell im Repo (CC0), Fenster 78 × 98 mm (Polaroid/9×9-Foto).
+
 ## Grenzfälle: nur mit Vorsicht oder gar nicht
 
-### 25. Steckspiel / Stapelturm (Deko-Spielzeug)
+### 28. Steckspiel / Stapelturm (Deko-Spielzeug)
 
 ![Steckspiel](images/steckspiel.png)
 
@@ -273,14 +309,14 @@ mit Lebensmittelkontakt, Fan-Art (Pokémon/Disney/LEGO), Handyhüllen, Kfz-Teile
 - **Quellmodell:** eigenes Modell im Repo (`models/stl/steckspiel.stl`, CC0).
 - **Recht: ⚠️ Spielzeug.** Wenn Form und Gestaltung auf Kinder unter 14 zielen, gilt die Spielzeugrichtlinie 2009/48/EG: CE, EN 71-1/-2/-3, technische Unterlagen, Konformitätserklärung. „Nicht als Spielzeug deklariert" ändert daran nichts. Als **Erwachsenen-Deko („Schreibtisch-Objekt")** deklarieren, kindliche Optik vermeiden — und im Zweifel nicht verkaufen (siehe `docs/recht-checkliste.md`).
 
-### 26. Flexi-/Articulated-Figuren (Drache, Tiere)
+### 29. Flexi-/Articulated-Figuren (Drache, Tiere)
 
 - **Preis:** 12–35 € · **Aufwand:** mittel, 3–6 h, print-in-place
 - **Warum:** Sehr hohe Nachfrage (Sammelserien), aber: **klassisches Kinderspielzeug** → CE + EN 71-Prüfung. Zudem sind viele Modelle **CC BY-NC-ND** (Verkauf verboten) oder nur mit kommerzieller Lizenz (z. B. Cinderwing3D, ca. 10 $/Monat) nutzbar.
 - **Recht: ⚠️ nur mit Prüfung und Lizenz.** Für die meisten Kleingewerbe nicht wirtschaftlich.
 - **Quellmodell:** https://www.thingiverse.com/thing:6515841 (CC BY-NC-ND 4.0 — **Verkauf nicht erlaubt**, nur Referenz) / https://www.cinderwing3d.com/ (kommerzielle Lizenz)
 
-### 27. Wandhaken / Garderobenhaken
+### 30. Wandhaken / Garderobenhaken
 
 ![Wandhaken](images/wandhaken.png)
 
@@ -289,21 +325,21 @@ mit Lebensmittelkontakt, Fan-Art (Pokémon/Disney/LEGO), Handyhüllen, Kfz-Teile
 - **Recht:** **Produkthaftung** — Traglast testen und angeben (z. B. „getestet mit 5 kg"), Montageanleitung, geeignete Dübel. Kein CE.
 - **Quellmodell:** https://www.thingiverse.com/thing:7026219 (CC BY-SA 4.0)
 
-### 28. Tabletop-Miniaturen / Gelände
+### 31. Tabletop-Miniaturen / Gelände
 
 - **Preis:** 5–15 € pro Figur, 25–60 € pro Set · **Aufwand:** klein (Resin), mittel (FDM-Gelände)
 - **Warum:** Belegtes Verkaufsvolumen (Etsy DE: einzelne Tabletop-Listings mit mehreren hundert Bewertungen).
 - **Recht:** **Keine fremde IP** (Warhammer, D&D-Charaktere, Filmfiguren). Nur eigene oder kommerziell lizenzierte Designs (z. B. Patreon-Lizenz der Designer).
 - **Quellmodell:** https://www.thingiverse.com/thing:5579061 (CC BY-NC 4.0 — **Verkauf nicht erlaubt**)
 
-### 29. Brettspiel-Inserts / Sortierboxen
+### 32. Brettspiel-Inserts / Sortierboxen
 
 - **Preis:** 25–70 € · **Aufwand:** groß, > 4 h, hoher Materialverbrauch
 - **Warum:** Klare Zahlungsbereitschaft bei Brettspiel-Fans, aber kleines Suchvolumen — eher Katalogergänzung als Hauptprodukt.
 - **Recht:** GPSR; Spielename nur beschreibend („passend für …"), keine Logos/Artwork des Verlags.
 - **Quellmodell:** https://www.thingiverse.com/thing:7084522 (CC BY-SA 4.0)
 
-### 30. Katzen-Futterball / Katzenspielzeug
+### 33. Katzen-Futterball / Katzenspielzeug
 
 - **Preis:** 6–18 € · **Aufwand:** klein, 1–2 h
 - **Warum:** Tierbedarf fällt **nicht** unter die Spielzeugrichtlinie → rechtlich deutlich einfacher als Kinderspielzeug. „Kein Kinderspielzeug" ist hier auch zutreffend.

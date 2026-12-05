@@ -284,6 +284,84 @@ def fix_mesh(path):
     return m
 
 
+
+# --------------------------------------------------- Magnete & Licht (12/2026)
+
+def tetris_magnete(zelle=20.0, dicke=6.0, magnet_d=6.4, magnet_t=2.2, abstand=16.0):
+    """7 Tetromino-Teile als Kuehlschrank-Magnete, Taschen fuer 6x2-mm-Neodym."""
+    teile = [
+        ("I", [(0, 0), (1, 0), (2, 0), (3, 0)]),
+        ("O", [(0, 0), (1, 0), (0, 1), (1, 1)]),
+        ("T", [(0, 0), (1, 0), (2, 0), (1, 1)]),
+        ("S", [(1, 0), (2, 0), (0, 1), (1, 1)]),
+        ("Z", [(0, 0), (1, 0), (1, 1), (2, 1)]),
+        ("J", [(0, 0), (0, 1), (1, 1), (2, 1)]),
+        ("L", [(2, 0), (0, 1), (1, 1), (2, 1)]),
+    ]
+    gesamt = None
+    x_offset, y_offset, zeilenhoehe, max_breite = 0.0, 0.0, 0.0, 178.0
+    for _name, zellen in teile:
+        stueck = None
+        for (cx, cy) in zellen:
+            ecke = cq.Workplane("XY").rect(zelle + 1.6, zelle + 1.6).extrude(dicke).translate(
+                (cx * zelle, cy * zelle, 0)).val()
+            stueck = ecke if stueck is None else stueck.fuse(ecke)
+        try:                                        # Aussenkanten einmalig runden
+            stueck = cq.Workplane(obj=stueck).edges("|Z").fillet(3.0).val()
+        except Exception:
+            pass
+        for (cx, cy) in zellen:                      # Magnettaschen von hinten
+            tasche = cq.Solid.makeCylinder(
+                magnet_d / 2.0, magnet_t + 1.0,
+                cq.Vector(cx * zelle, cy * zelle, dicke - magnet_t), cq.Vector(0, 0, 1))
+            stueck = stueck.cut(tasche)
+        bb = stueck.BoundingBox()
+        if x_offset + bb.xlen > max_breite and x_offset > 0:   # naechste Zeile
+            x_offset = 0.0
+            y_offset += zeilenhoehe + abstand
+            zeilenhoehe = 0.0
+        stueck = stueck.translate(cq.Vector(x_offset - bb.xmin, y_offset - bb.ymin, 0))
+        gesamt = stueck if gesamt is None else gesamt.fuse(stueck)
+        x_offset += bb.xlen + abstand
+        zeilenhoehe = max(zeilenhoehe, bb.ylen)
+    return gesamt
+
+
+def magnet_fotorahmen(b=96.0, h=116.0, t=7.0, rand=9.0):
+    """Kuehlschrank-Fotorahmen fuer Polaroid/9x9-Foto, 2 Magnete 6x2 mm."""
+    rahmen = (cq.Workplane("XY").rect(b, h).extrude(t)
+              .edges("|Z").fillet(6.0).val())
+    fenster = (cq.Workplane("XY").rect(b - 2 * rand, h - 2 * rand).extrude(t + 2)
+               .translate((0, 0, -1)).val())
+    s = rahmen.cut(fenster)
+    lippe = (cq.Workplane("XY").rect(b - 2 * rand + 7, h - 2 * rand + 7).extrude(t + 2)
+             .translate((0, 0, -1)).val())
+    s = s.cut(lippe)
+    for y in (-h / 4, h / 4):                        # Magnettaschen
+        s = s.cut(cq.Solid.makeCylinder(3.2, 3.6, cq.Vector(0, y, t - 2.0),
+                                        cq.Vector(0, 0, 1)))
+    return s
+
+
+def teelicht_stern(d=74.0, h=52.0, wand=2.6, sterne=8):
+    """Teelichthalter mit Stern-Aussparungen (LED-Teelicht, Licht faellt durch)."""
+    form = lathe([(0, 0), (d / 2, 0), (d / 2, h), (d / 2 - wand, h),
+                  (d / 2 - wand, 5.0), (0, 5.0)])
+    for i in range(sterne):
+        winkel = 360.0 / sterne * i
+        pts = []
+        for k in range(10):
+            r = 10.0 if k % 2 == 0 else 4.2
+            ang = math.pi / 2 + k * math.pi / 5
+            pts.append((r * math.cos(ang), r * math.sin(ang)))
+        # Stern in der XZ-Ebene, extrudiert entlang -Y, dann an die Wand gedreht
+        stern = (cq.Workplane("XZ").polyline(pts).close().extrude(18.0)
+                 .translate((0, -(d / 2 - 5.0), h / 2 + 6.0))
+                 .rotate((0, 0, 0), (0, 0, 1), winkel).val())
+        form = form.cut(stern)
+    return form
+
+
 MODELS = {
     "spiralvase": spirol_vase,
     "facettenvase": facetten_vase,
@@ -307,6 +385,9 @@ MODELS = {
     "steckspiel": steckspiel,
     "eierhalter": eierhalter,
     "gewuerzregal": gewuerzregal,
+    "tetris_magnete": tetris_magnete,
+    "magnet_fotorahmen": magnet_fotorahmen,
+    "teelicht_stern": teelicht_stern,
 }
 
 if __name__ == "__main__":
