@@ -15,6 +15,7 @@ Stand: **04.12.2026** · Alle Preise in EUR, Verkauf an Endkunden in DE.
 | [`PRODUKTE.md`](PRODUKTE.md) | 34 Ideen: 28 Hauptprodukte + 6 Grenzfälle + „was nicht läuft", je mit Bild, Preis, Aufwand, Rechtsstatus, Quellmodell |
 | [`docs/recht-checkliste.md`](docs/recht-checkliste.md) | To-do-Liste vor dem ersten Verkauf: Gewerbe, GPSR, Spielzeug, Lizenzen, LUCID, Produkthaftung |
 | [`docs/preise-und-kalkulation.md`](docs/preise-und-kalkulation.md) | Preisformel, Beispielrechnung, Faustregeln, was die Marge killt |
+| [`docs/printables-commercial.md`](docs/printables-commercial.md) | Welche beliebten Printables-Modelle man verkaufen darf — Lizenzregeln + geprüfte Beispiele |
 | [`docs/quellen.md`](docs/quellen.md) | Alle Links, getrennt in Gesetze/Behörden, Marktbeobachtung, Fremdmodelle |
 | [`models/`](models/) | Python-Skripte + fertige STLs von 26 druckbaren Beispielmodellen (CadQuery / CC0) |
 | [`images/`](images/) | Renderings aller Modelle (eigene Bilder, keine fremden Produktfotos) |
